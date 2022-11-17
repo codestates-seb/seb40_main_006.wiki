@@ -7,6 +7,7 @@
 - style: 스타일 수정
 - chore: 기타
 - docs: 문서 수정
+- merge: 머지 커밋
 
 ## 💟 commit-rules
 

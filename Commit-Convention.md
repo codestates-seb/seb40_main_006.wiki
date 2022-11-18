@@ -1,7 +1,8 @@
 ## 💟 git-commit-convention
 
 - feat: 새로운 기능 추가
-- fix: 코드 수정
+- fix: 버그 수정
+- add: 코드 추가
 - test: 테스트 코드 추가
 - refactor: 코드 리팩토링
 - style: 스타일 수정

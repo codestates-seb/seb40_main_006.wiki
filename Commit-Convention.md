@@ -8,7 +8,7 @@
 - style: 스타일 수정
 - chore: 기타
 - docs: 문서 수정
-- merge: 가져온 브랜치 -> 병합한 브랜치
+- merge: 가져온 브랜치 => 병합한 브랜치
 
 ## 💟 commit-rules
 
